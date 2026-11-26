@@ -1,0 +1,21 @@
+# Dataset grande (3,3 GB): baixe o DIV2K e coloque as imagens em DIV2K/
+DIV2K/
+
+# Executáveis compilados
+encoder
+decoder
+
+# Arquivos gerados pelo Bit_Planes.py na raiz do projeto
+/plano_bit_*.txt
+/plano_bit_*_encoded.bin
+/saida_*.txt
+/resultado_planos_bits.png
+*_encoded.bin
+
+# Python
+__pycache__/
+*.pyc
+**/DIV2K/
+**/Kodak/
+**/kodak/
+*.bin
